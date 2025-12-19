@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taighun - Interactive RPG Map</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            font-family: 'Georgia', serif;
+        }
+        
+        #map-container {
+            position: relative;
+            overflow: hidden;
+            background: radial-gradient(circle, rgba(30, 41, 59, 0.8) 0%, rgba(15, 23, 42, 0.95) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        #map-image {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+        
+        .clickable-area {
+            position: absolute;
+            border: 2px solid transparent;
+            border-radius: 50%;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            background: radial-gradient(circle, rgba(59, 130, 246, 0.3) 0%, rgba(59, 130, 246, 0) 70%);
+            animation: pulse 2s infinite;
+            z-index: 10;
+        }
+        
+        .clickable-area:hover {
+            border-color: rgba(96, 165, 250, 0.8);
+            background: radial-gradient(circle, rgba(59, 130, 246, 0.5) 0%, rgba(59, 130, 246, 0.1) 70%);
+            transform: scale(1.1);
+            box-shadow: 0 0 20px rgba(59, 130, 246, 0.6);
+        }
+        
+        @keyframes pulse {
+            0%, 100% {
+                box-shadow: 0 0 10px rgba(59, 130, 246, 0.4);
+            }
+            50% {
+                box-shadow: 0 0 20px rgba(59, 130, 246, 0.7);
+            }
+        }
+        
+        .tooltip {
+            position: absolute;
+            background: rgba(15, 23, 42, 0.95);
+            color: #f1f5f9;
+            padding: 8px 12px;
+            border-radius: 6px;
+            font-size: 14px;
+            pointer-events: none;
+            z-index: 1000;
+            border: 1px solid rgba(59, 130, 246, 0.5);
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+            white-space: nowrap;
+        }
+        
+        .btn {
+            transition: all 0.3s ease;
+        }
+        
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(59, 130, 246, 0.4);
+        }
+        
+        .navigation-history {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        
+        .breadcrumb-item {
+            color: #94a3b8;
+            cursor: pointer;
+            transition: color 0.2s;
+        }
+        
+        .breadcrumb-item:hover {
+            color: #60a5fa;
+        }
+        
+        .breadcrumb-separator {
+            color: #475569;
+        }
+    </style>
+</head>
+<body class="min-h-screen p-4">
+    <div class="max-w-7xl mx-auto">
+        <!-- Header -->
+        <header class="mb-6 text-center">
+            <h1 class="text-4xl font-bold text-slate-100 mb-2">Mapa interativo - Taighún</h1>
+            <p class="text-slate-400" id="map-description">Explore o mundo de Taighún</p>
+        </header>
+        
+        <!-- Navigation Bar -->
+        <div class="bg-slate-800/50 backdrop-blur-sm rounded-lg p-4 mb-4 border border-slate-700">
+            <div class="flex flex-col sm:flex-row justify-between items-center gap-4">
+                <!-- Breadcrumb Navigation -->
+                <div class="navigation-history" id="breadcrumb"></div>
+                
+                <!-- Control Buttons -->
+                <div class="flex gap-2">
+                    <button id="btn-back" class="btn bg-slate-700 hover:bg-slate-600 text-white px-4 py-2 rounded-lg disabled:opacity-50 disabled:cursor-not-allowed" disabled>
+                        ← Voltar
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Map Container -->
+        <div class="bg-slate-800/30 backdrop-blur-sm rounded-lg p-4 border border-slate-700">
+            <div id="map-container" class="relative mx-auto rounded-lg overflow-hidden" style="max-width: 100%; height: 800px;">
+                <img id="map-image" src="" alt="Map" class="w-full h-full object-contain">
+                <!-- Clickable areas will be dynamically added here -->
+            </div>
+        </div>
+        
+        <!-- Info Panel -->
+        <div class="mt-4 bg-slate-800/50 backdrop-blur-sm rounded-lg p-4 border border-slate-700">
+            <h2 class="text-xl font-semibold text-slate-100 mb-2" id="map-title">Loading...</h2>
+            <p class="text-slate-400 text-sm" id="map-info">Clique nas áreas destacadas para explorar diferentes locais</p>
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
