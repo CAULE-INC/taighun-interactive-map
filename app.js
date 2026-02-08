@@ -26,7 +26,14 @@ class InteractiveMap {
                         "name": "Continente de Ibexus",
                         "image": "images/ibexus.jpg",
                         "description": "Continente de Ibexus",
-                        "info": `“Abrigando nações tão fortes e antigas quanto a magia de suas terras, o continente de Íbexus — ou Galdiivia, a Terra Sagrada — representa o berço da crença nos Quatro Deuses, seres celestiais que simbolizam o contraste e o equilíbrio entre os incontáveis fenômenos do mundo. Criadores da realidade e do universo, cada entidade, antes de ascender às dimensões intocadas por seus intentos, assumiu um papel crucial na preservação de tudo que constitui a tecitura de seu Plano Compreensível, assim como a evolução da humanidade, a legítima herdeira do propósito divino. Através da Sanidade — a energia que os Deuses respiram e o elemento cósmico que interliga todas as criações e concepções, tangíveis e intangíveis —, a religião galdiivita permanece como um arauto da gênese sagrada. Logo, entendê-la é o mesmo que compreender as raízes de um mundo que já foi um deus.”`,
+                        "info": `“Abrigando nações tão fortes e antigas quanto a magia de suas terras, o continente de Íbexus 
+                                — ou Galdiivia, a Terra Sagrada — representa o berço da crença nos Quatro Deuses, seres celestiais que 
+                                simbolizam o contraste e o equilíbrio entre os incontáveis fenômenos do mundo. Criadores da realidade e 
+                                do universo, cada entidade, antes de ascender às dimensões intocadas por seus intentos, assumiu um papel 
+                                crucial na preservação de tudo que constitui a tecitura de seu Plano Compreensível, assim como a evolução 
+                                da humanidade, a legítima herdeira do propósito divino. Através da Sanidade — a energia que os Deuses respiram 
+                                e o elemento cósmico que interliga todas as criações e concepções, tangíveis e intangíveis —, a religião galdiivita 
+                                permanece como um arauto da gênese sagrada. Logo, entendê-la é o mesmo que compreender as raízes de um mundo que já foi um deus.”`,
                         "clickableAreas": [
                             {
                                 "name": "Dragor, a Grande Nação Vermelha",
@@ -37,6 +44,38 @@ class InteractiveMap {
                                 "tooltip": "Dragor, a Grande Nação Vermelha"
                             },
                             {
+                                "name": "Floresta Devoradora",
+                                "x": 1125,
+                                "y": 980,
+                                "radius": 70,
+                                "linkedMap": "florestaDevoradora",
+                                "tooltip": "Floresta Devoradora"
+                            },
+                            {
+                                "name": "Arandur, a Planície da Grande Montanha",
+                                "x": 1005,
+                                "y": 820,
+                                "radius": 70,
+                                "linkedMap": "arandur",
+                                "tooltip": "Arandur, a Planície da Grande Montanha"
+                            },
+                            {
+                                "name": "Gryndsted, o Berço da Prata",
+                                "x": 1315,
+                                "y": 345,
+                                "radius": 70,
+                                "linkedMap": "gryndsted",
+                                "tooltip": "Gryndsted, o Berço da Prata"
+                            },
+                            {
+                                "name": "Montanhas Gélidas",
+                                "x": 1475,
+                                "y": 205,
+                                "radius": 70,
+                                "linkedMap": "montanhasGelidas",
+                                "tooltip": "Montanhas Gélidas"
+                            },
+                            {
                                 "name": "Faraborg, o Sonho dos Ébrios",
                                 "x": 1250,
                                 "y": 655,
@@ -45,14 +84,71 @@ class InteractiveMap {
                                 "tooltip": "Faraborg, o Sonho dos Ébrios"
                             },
                             {
+                                "name": "Svallgen, a Província dos Homens do Sal",
+                                "x": 1550,
+                                "y": 715,
+                                "radius": 70,
+                                "linkedMap": "svallgen",
+                                "tooltip": "Svallgen, a Província dos Homens do Sal"
+                            },
+                            {
                                 "name": "Heraning, a Cidade sem Rei",
                                 "x": 908,
                                 "y": 655,
                                 "radius": 70,
                                 "linkedMap": "heraning",
                                 "tooltip": "Heraning, a Cidade sem Rei"
+                            },
+                            {
+                                "name": "Mahrstal, o Reino da Floresta",
+                                "x": 670,
+                                "y": 495,
+                                "radius": 70,
+                                "linkedMap": "mahrstal",
+                                "tooltip": "Mahrstal, o Reino da Floresta"
+                            },
+                            {
+                                "name": "Floresta Mahrstalli",
+                                "x": 970,
+                                "y": 455,
+                                "radius": 70,
+                                "linkedMap": "florestaMahrstalli",
+                                "tooltip": "Floresta Mahrstalli"
+                            },
+                            {
+                                "name": "Ebeltar, o Burgo Dourado",
+                                "x": 430,
+                                "y": 850,
+                                "radius": 70,
+                                "linkedMap": "ebeltar",
+                                "tooltip": "Ebeltar, o Burgo Dourado"
+                            },
+                            {
+                                "name": "Birkaerod, o Reino do Guerreiro",
+                                "x": 720,
+                                "y": 1120,
+                                "radius": 70,
+                                "linkedMap": "birkaerod",
+                                "tooltip": "Birkaerod, o Reino do Guerreiro"
+                            },
+                            {
+                                "name": "Gunn’Doh’Ine, o Lar dos Demônios",
+                                "x": 680,
+                                "y": 1310,
+                                "radius": 70,
+                                "linkedMap": "gunndohine",
+                                "tooltip": "Gunn’Doh’Ine, o Lar dos Demônios"
                             }
                         ]
+                    },
+                    "gunndohine": {
+                        "id": "gunndohine",
+                        "name": "Gunn’Doh’Ine, o Lar dos Demônios",
+                        "image": "images/gunndohine.png",
+                        "description": "Gunn’Doh’Ine, o Lar dos Demônios",
+                        "info": `Antes seduzidos pelas terras imperiais, os cavaleiros do sul romperam seus laços com o mundo conhecido e recolheram-se às vastas estepes, onde o outrora vibrante idioma do Povo de Bronze foi sufocado por um silêncio ritualístico e opressor. O culto aos Quatro Iluminados — marcado pela piedade do Carneiro, a prudência da Coruja e a vontade de Gnatos — degenerou-se na adoração fanática ao sangue do Morcego, enquanto a Língua dos Enterrados, antes domada pelos impérios, passou a sussurrar verdades proibidas por meio da magia madanesa. Com o surgimento de uma cordilheira negra, pontiaguda como uma coroa de obsidiana que devorou as praias do sul, Birkaerod entrou em declínio: memórias se perdiam, garanhões rareavam e os Lordes dos Corcéis abandonavam seus deuses. Quando a Ordem dos Caçadores tentou erradicar o idioma profano, encontrou apenas a Bruma Sanguinária — uma névoa vermelha, metálica e nauseante que engoliu o Lar dos Cavaleiros. Desde então, a região permanece isolada, vigiada e intocada, pois todas as expedições enviadas às planícies corrompidas retornaram apenas como silêncio. Nada se sabe sobre o destino das gerações birkaerodianas que viveram sob a Bruma, exceto que as antigas tribos do sul jamais emergiram como eram — mas como algo profundamente perverso.`,
+                        "parentMap": "ibexus",
+                        "clickableAreas": []
                     },
                     "dragor": {
                         "id": "dragor",
@@ -149,7 +245,7 @@ class InteractiveMap {
             this.mapTitle.textContent = `${mapData.name} (Image not found)`;
             this.mapDescription.textContent = `Could not load ${mapData.image}. Please add the image file.`;
         };
-        
+
         // If image is already loaded (cached), trigger the load event
         if (this.mapImage.complete && this.mapImage.naturalWidth > 0) {
             this.mapImage.onload();
@@ -218,7 +314,7 @@ class InteractiveMap {
         // Get the actual displayed size and position of the image
         const imgRect = this.mapImage.getBoundingClientRect();
         const containerRect = this.mapContainer.getBoundingClientRect();
-        
+
         // Calculate scale based on actual displayed size vs natural size
         const scaleX = imgRect.width / this.mapImage.naturalWidth;
         const scaleY = imgRect.height / this.mapImage.naturalHeight;
@@ -226,7 +322,7 @@ class InteractiveMap {
         // Calculate position relative to the image's position within the container
         const offsetX = imgRect.left - containerRect.left;
         const offsetY = imgRect.top - containerRect.top;
-        
+
         const x = (area.x * scaleX) + offsetX;
         const y = (area.y * scaleY) + offsetY;
         const radius = area.radius * Math.min(scaleX, scaleY);
@@ -235,7 +331,7 @@ class InteractiveMap {
         areaElement.style.top = `${y - radius}px`;
         areaElement.style.width = `${radius * 2}px`;
         areaElement.style.height = `${radius * 2}px`;
-        
+
         console.log(`Positioned area at (${x}, ${y}) with radius ${radius}, scale: ${scaleX.toFixed(2)}x${scaleY.toFixed(2)}`);
     }
 
